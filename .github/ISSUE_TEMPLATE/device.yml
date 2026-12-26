@@ -1,0 +1,25 @@
+name: Device compatibility
+description: Share a verified result or request support for a TV or media player.
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Manufacturer, model and software version
+      description: Do not include serial numbers, IP addresses, tokens or MAC addresses.
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How do you connect?
+      options:
+        - Direct local connection
+        - Home Assistant
+        - Other or unknown
+  - type: textarea
+    id: findings
+    attributes:
+      label: What works or needs support?
+      description: Include the app version and any results for discovery, pairing, keys, volume, pointer, text and power. Link public protocol documentation if available.
+    validations:
+      required: true

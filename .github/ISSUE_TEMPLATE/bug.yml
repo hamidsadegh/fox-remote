@@ -1,0 +1,26 @@
+name: Bug report
+description: Report a crash, pairing problem, missing control or other unexpected behavior.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For security issues use SECURITY.md. Remove tokens, local addresses, device IDs, passwords and pairing data from text and screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Fox Remote and Android versions
+      placeholder: Fox Remote 1.0.2 on Android 15
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: TV model, firmware and connection type
+      description: Include the Home Assistant integration if relevant. Leave out serial numbers.
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: Include what you expected and what actually happened.
+    validations:
+      required: true

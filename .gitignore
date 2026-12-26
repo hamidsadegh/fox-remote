@@ -1,0 +1,29 @@
+# Local Android builds and signing material
+/build/
+*.apk
+*.aab
+*.idsig
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.pem
+*.key
+*.der
+*.crt
+pass
+keystore.properties
+local.properties
+.env*
+*.log
+*.hprof
+*.zip
+
+# IDE and platform files
+.idea/
+.gradle/
+*.iml
+.DS_Store
+.vscode/
+__pycache__/
+.venv/
